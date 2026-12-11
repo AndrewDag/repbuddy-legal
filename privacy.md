@@ -13,7 +13,7 @@ Rep Buddy ("Rep Buddy", "we", "us") is an iPhone app that helps field sales repr
 - Most of what you put into Rep Buddy stays on your iPhone.
 - Your account and a copy of your Rep Buddy data are stored with our backend provider so your data is tied to your account.
 - Your location is used on your phone only. We never receive it.
-- No ads, no tracking, no analytics, and we never sell your information.
+- No ads, no tracking, and we never sell your information. Anonymous usage counts help us improve the app, and you can turn them off in Settings.
 - You can delete your account and its data at any time from **Settings → Account → Delete Account**.
 
 ## Information we collect
@@ -21,6 +21,8 @@ Rep Buddy ("Rep Buddy", "we", "us") is an iPhone app that helps field sales repr
 **Account information.** You sign in with Apple. Apple gives us a unique account identifier and an email address, which may be a private relay address if you choose "Hide My Email." If you turn on two-step verification, a secret for your authenticator app is stored by our authentication provider so it can check your codes.
 
 **Data you enter.** Offices, the people who work there (such as physician and staff names), schedules, calls, visit notes, routes, planned events, preferred restaurants and hotels, your home address, goals, and app settings. This is stored on your iPhone. When you first sign in, a copy of the data already saved on that iPhone (including any scanned business-card photos) is uploaded to your account so it is attached to you.
+
+**Anonymous usage data.** To learn which features are used, the app sends simple counts, such as "a day was completed with 6–10 stops" or "routes were generated." Each record contains only the event name, rounded ranges or yes/no values, the app and iOS version, and the date (no time of day). It is grouped under a random identifier created on your iPhone that is **not linked to your account**. It never includes office or people names, addresses, locations, call types, notes, or anything else you type. You can turn this off at any time in **Settings → Privacy → Share Usage Data**, which also discards anything not yet sent. Because this data isn't linked to you, it is not removed when you delete your account.
 
 **Information we do not collect.** Your location, your contacts, your calendar contents, your photos library, and your Face ID data never leave your phone and are never sent to us.
 
@@ -38,7 +40,7 @@ You may record business information about healthcare professionals and their off
 
 ## How we use information
 
-Only to provide the app: to sign you in, keep your data attached to your account, and let you restore and manage it. We do not use your information for advertising, profiling, or tracking, and we do not sell or rent it.
+To provide the app: to sign you in, keep your data attached to your account, and let you restore and manage it. Anonymous usage data is used only to understand how the app is used and improve it. We do not use your information for advertising, profiling, or tracking, and we do not sell or rent it.
 
 ## Service providers
 
